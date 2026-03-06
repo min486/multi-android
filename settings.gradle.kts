@@ -22,3 +22,4 @@ dependencyResolutionManagement {
 rootProject.name = "multi-android"
 include(":app")
 include(":core")
+include(":domain")
