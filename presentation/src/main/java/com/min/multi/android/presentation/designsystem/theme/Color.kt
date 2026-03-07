@@ -1,4 +1,4 @@
-package com.min.multi.android.ui.theme
+package com.min.multi.android.presentation.designsystem.theme
 
 import androidx.compose.ui.graphics.Color
 

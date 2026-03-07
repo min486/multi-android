@@ -1,4 +1,4 @@
-package com.min.multi.android.ui.theme
+package com.min.multi.android.presentation.designsystem.theme
 
 import android.app.Activity
 import android.os.Build
